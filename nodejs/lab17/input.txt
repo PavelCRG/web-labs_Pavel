@@ -1,0 +1,7 @@
+[DEBUG] Application started
+[INFO] Server is ready
+[WARN] Disk space is low
+[ERROR] Cannot read configuration
+[INFO] User logged in
+[ERROR] Network connection failed
+[DEBUG] Request id=17

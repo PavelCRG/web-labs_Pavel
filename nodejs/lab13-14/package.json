@@ -1,0 +1,13 @@
+{
+  "name": "countdown-server",
+  "version": "1.0.0",
+  "description": "HTTP-сервер обратного отсчёта для лабораторной работы 13-14",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
